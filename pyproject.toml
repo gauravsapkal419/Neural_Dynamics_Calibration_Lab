@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simfit-arena"
+version = "0.1.0"
+description = "Benchmark of search methods for calibrating neural-population simulators"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+opt = ["optuna", "cma"]
+dev = ["pytest", "ipykernel", "optuna", "cma"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
