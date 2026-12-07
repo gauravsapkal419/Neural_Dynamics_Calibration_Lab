@@ -188,9 +188,9 @@ To make the task harder:
 
 This is intentional: benchmark design is part of the project. A benchmark is useful only when it can separate methods that perform differently.
 
-## Skills demonstrated
+##  What I will learn:
 
-This project demonstrates experience with:
+This project helps one to get hands on experience with:
 
 - Scientific computing in Python
 - Dynamical systems and neural-mass modeling
